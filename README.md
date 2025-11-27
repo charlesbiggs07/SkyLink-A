@@ -23,11 +23,11 @@ SkyLink-A transforms a standard Wi-Fi FPV connection into a **general-purpose, l
 ```
  ┌────────────────────────┐      5 GHz Wi-Fi AP      ┌────────────────────────┐
  │ RunCam WiFi 2 Camera   │ <──────────────────────> │ Radxa Zero 3W Ground   │
- │ (OpenIPC Firmware)      │                         │ Station (Linux SBC)    │
- └────────────┬───────────┘                         └─────────────┬──────────┘
-              │ (UDP Video Stream)                                   │
-              │                                                       │
-              ▼                                                       ▼
+ │ (OpenIPC Firmware)     │                          │ Station (Linux SBC)    │
+ └────────────┬───────────┘                          └─────────────┬──────────┘
+              │ (UDP Video Stream)                                 │
+              │                                                    │
+              ▼                                                    ▼
       ┌─────────────────┐                                ┌─────────────────────┐
       │ ESP32-C5 Module │ <────────────UDP────────────── │ ht_relay.py         │
       │ (Servo Control) │                                │ (Head-tracking →    │
