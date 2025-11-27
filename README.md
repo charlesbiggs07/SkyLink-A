@@ -64,7 +64,7 @@ Nano 33 IMU → Serial → Radxa → UDP → ESP32-C5 → PWM → Servos
 ### ✔ Modular and Extensible
 Because SkyLink-A is pure network transport:
 
-- Any MCU or SBC can join the system  
+- Any 5 GHz MCU or SBC can join the system  
 - Any sensor can be added  
 - Any ground-station software can generate packets  
 
@@ -167,7 +167,7 @@ For substantial changes, please open an issue to discuss your idea first.
 
 ## Contact
 
-(Insert your preferred contact method here.)
+Please leave me a message via GitHub.
 
 ---
 
