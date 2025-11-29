@@ -1,0 +1,21 @@
+SkyLink-A/
+├─ README.md
+├─ LICENSE.md
+├─ CONTRIBUTING.md
+├─ SETUP.md
+├─ groundstation/
+│  ├─ ht_relay.py          # Nano33 IMU → UDP
+│  ├─ config_example.yml   # serial port, IP/port, scaling
+│  └─ tools/
+│     ├─ udp_sender.py     # manual test: send yaw,pitch
+│     └─ udp_listener.py   # debug: print incoming packets
+├─ firmware/
+│  ├─ esp32-c5/
+│  │  └─ main/             # ESP-IDF project
+│  │     ├─ CMakeLists.txt
+│  │     └─ main.c         # Wi-Fi + UDP + LEDC servos
+│  └─ nano33-imu/
+│     └─ SkyLinkA_IMU.ino  # headtracking serial output
+└─ openipc/
+   ├─ notes.md             # how camera is configured
+   └─ sample_stream.sh     # example OpenIPC stream config
